@@ -5,7 +5,7 @@ Need help with FanTribe? You're in the right place.
 ## Contact Us
 The fastest way to reach us is email. We aim to respond within 2–3 business days.
 
-**Email:** YOUR_EMAIL_HERE
+**Email:** info@tryhomekitchen.com
 
 When you write in, it helps to include:
 - The email address tied to your FanTribe account
@@ -39,4 +39,4 @@ Email us at the address above from the email tied to your account and request de
 Email us with your device type, what you were doing, and a screenshot if possible. We'll get on it.
 
 ## Stay Connected
-Follow us on social for updates, features, and match-day moments. (Add your handles here.)
+Follow us on social for updates, features, and match-day moments. 
